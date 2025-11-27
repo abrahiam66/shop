@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>وثائق API</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+  <style>
+    body { background: #f9f9f9; font-family: 'Cairo', sans-serif; }
+    .doc-header { background: #1b1b1b; color: #f0b90b; padding: 30px; text-align: center; }
+    .section { margin: 30px 0; }
+    .endpoint { background: #fff; border:1px solid #ccc; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+    .endpoint h5 { color: #333; }
+    .endpoint .method { display: inline-block; padding: 4px 8px; border-radius: 4px; font-size: 14px; color: #fff; }
+    .endpoint .GET { background: #28a745; }
+    .endpoint .POST { background: #007bff; }
+    pre { background: #272822; color: #f8f8f2; padding: 15px; overflow-x: auto; }
+
+    
+  </style>
+</head>
+<body>
+
+  <div class="doc-header">
+    <h1>API Documentation</h1>
+    <p>واجهة شبيهة تمامًا بـ Postman Documenter لعرض اختبارات endpoints ومثال على response</p>
+  </div>
+
+  <div class="container">
+
+    <!-- مقدمة -->
+    <div class="section">
+      <h3>الوصف العام</h3>
+      <p>هذا الـ API يتيح لك تنفيذ عمليات مثل إنشاء حساب، جلب البيانات، تحديث، حذف...</p>
+    </div>
+
+    <!-- Endpoint 1 -->
+    <div class="endpoint">
+      <span class="method GET">GET</span>
+      <h5>/api/users</h5>
+      <p>استرجاع قائمة المستخدمين.</p>
+      <strong>Example Response:</strong>
+      <pre>
+200 OK
+[
+  {
+    "id": 1,
+    "name": "Ibrahim",
+    "email": "ibrahim@example.com"
+  }
+]
+      </pre>
+    </div>
+
+    <!-- Endpoint 2 -->
+    <div class="endpoint">
+      <span class="method POST">POST</span>
+      <h5>/api/users</h5>
+      <p>إنشاء مستخدم جديد.</p>
+      <strong>Body Example:</strong>
+      <pre>
+{
+  "name": "Ibrahim",
+  "email": "ibrahim@example.com",
+  "password": "••••••"
+}
+      </pre>
+      <strong>Example Response:</strong>
+      <pre>
+201 Created
+{
+  "id": 10,
+  "name": "Ibrahim",
+  "email": "ibrahim@example.com"
+}
+      </pre>
+    </div>
+
+    <!-- تذييل مستند -->
+    <div class="section text-center">
+      <p>موثّق باستخدام أسلوب Postman Documenter.</p>
+    </div>
+
+  </div>
+</body>
+</html>

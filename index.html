@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HOME </title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-dark">
+    <div class="container-fluid">
+<img src="img/download (1).png" alt="لوجو" width="100px">
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-controls="menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </nav>
+<div class="offcanvas offcanvas-end" tabindex="-1" id="menu" aria-labelledby="menuLabel">
+  <div class="offcanvas-header justify-content-between">
+    <button id="modeToggle" class="btn btn-sm btn-warning">نهار / ليل</button>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+
+  <div class="offcanvas-body d-flex flex-column justify-content-between">
+   <div>
+  <a href="index.html"><i class="fas fa-house-gear"></i> الرئيسية</a>
+  <a href="link/وثائق.html"><i class="fas fa-file-alt"></i> وثائق API</a>
+  <a href="link/تسجيل الدخول .html"><i class="fas fa-sign-in-alt"></i> تسجيل الدخول</a>
+  <a href="link/تسجيل الدخول .html"><i class="fas fa-user-plus"></i> إنشاء حساب</a>
+
+  <!-- أيقونات السوشيال في سطر واحد وتحت الينكات مباشرة -->
+  <div class="d-flex justify-content-center gap-3 social-icons mt-3">
+    <a href="#"><i class="fab fa-facebook"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-telegram"></i></a>
+    <a href="#"><i class="fab fa-linkedin"></i></a>
+  </div>
+</div>
+
+  </div>
+</div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const images = document.querySelectorAll('.slider-container img');
+    let current = 0;
+
+    setInterval(() => {
+      images[current].classList.remove('active');
+      current = (current + 1) % images.length;
+      images[current].classList.add('active');
+    }, 2000);
+  </script>
+
+<div class="container my-card-container">
+  <div class="custom-card">
+    <img src="img/1.jpg" class="slider-image active" alt="صورة 1">
+    <img src="img/2.jpg" class="slider-image" alt="صورة 2">
+    <img src="img/3.jpg" class="slider-image" alt="صورة 3">
+  </div>
+</div>
+<script>
+  const slides = document.querySelectorAll('.slider-image');
+  let currentIndex = 0;
+
+  setInterval(() => {
+    slides[currentIndex].classList.remove('active');
+    currentIndex = (currentIndex + 1) % slides.length;
+    slides[currentIndex].classList.add('active');
+  }, 2000);
+</script>
+<div class="container my-4 text-center">
+  <input type="text" id="welcomeInput" class="form-control text-center fs-5 fw-bold" placeholder="" readonly>
+</div>
+<script>
+  const input = document.getElementById("welcomeInput");
+  const message = "مرحبًا بك! تواصل مع المبرمج الآن لمعرفة الأسعار 💬";
+  let i = 0;
+
+  function type() {
+    if (i <= message.length) {
+      input.placeholder = message.substring(0, i);
+      i++;
+    } else {
+      i = 0;
+      input.placeholder = "";
+    }
+    setTimeout(type, 150);
+  }
+
+  type();
+</script>
+
+
+
+<!-- كروت الشحن -->
+<div class="container mt-2">
+  <div class="row g-4">
+
+    <!-- كارت 1 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/1.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">شحن ببجي</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 2 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/2.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">شحن فري فاير</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 3 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/3.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">بطاقات Google Play</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 4 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/4.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">بطاقات Apple</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 5 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/5.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">متابعين تيك توك</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 6 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/6.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">مشاهدات يوتيوب</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 7 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/7.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">شحن كول أوف ديوتي</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 8 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/8.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">تفعيل واتساب</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 9 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/9.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">بطاقات Steam</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 10 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/10.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">بطاقات Netflix</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 11 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/11.png" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">بطاقات أمازون</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 12 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/12.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">بطاقات PSN</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 13 -->
+
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/5.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">متابعين تيك توك</h5>
+        </div>
+      </div>
+    </div>
+    <!-- كارت 14 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/1.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">شحن ببجي</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 15 -->
+     
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/4.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">بطاقات Apple</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- كارت 16 -->
+
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/11.png" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">بطاقات أمازون</h5>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- كارت 17 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/12.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">بطاقات PSN</h5>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- كارت 17 -->
+    <div class="col-6 col-md-4">
+      <div class="card game-card">
+        <div class="img-container">
+          <img src="img/2.jpg" alt="">
+          <div class="light-bar"></div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">شحن فري فاير</h5>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  
+
+
+
+<div class="container my-card-container">
+  <div class="custom-card">
+    <a href="link/العروض.html">
+      <img src="img/100.png" class="slider-image active" alt="عرض خاص">
+    </a>
+    <div class="card-title-overlay">قسم العروض</div>
+  </div>
+</div>
+
+
+<!--  الضمان والمميزات -->
+<div class="container my-5">
+  <div class="row g-4 justify-content-center">
+
+    <!-- سرعة -->
+    <div class="col-6 col-md-2">
+      <div class="feature-card text-center">
+        <i class="fas fa-bolt fa-2x mb-2 text-warning"></i>
+        <h6 class="text-white">السرعة</h6>
+      </div>
+    </div>
+
+    <!-- الموثوقية -->
+    <div class="col-6 col-md-2">
+      <div class="feature-card text-center">
+        <i class="fas fa-shield-alt fa-2x mb-2 text-warning"></i>
+        <h6 class="text-white">الموثوقية</h6>
+      </div>
+    </div>
+
+    <!-- سهولة الدفع -->
+    <div class="col-6 col-md-2">
+      <div class="feature-card text-center">
+        <i class="fas fa-credit-card fa-2x mb-2 text-warning"></i>
+        <h6 class="text-white">سهولة الدفع</h6>
+      </div>
+    </div>
+
+    <!-- برمجة -->
+    <div class="col-6 col-md-2">
+      <div class="feature-card text-center">
+        <i class="fas fa-code fa-2x mb-2 text-warning"></i>
+        <h6 class="text-white">برمجة احترافية</h6>
+      </div>
+    </div>
+
+    <!-- تصميم -->
+    <div class="col-6 col-md-2">
+      <div class="feature-card text-center">
+        <i class="fas fa-paint-brush fa-2x mb-2 text-warning"></i>
+        <h6 class="text-white">تصميم جذاب</h6>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- قسم نبذة عن الموقع -->
+<div class="container my-5">
+  <div class="about-card p-4 rounded text-white">
+    <h4 class="mb-3 text-warning text-center">من نحن</h4>
+    <p>
+      يقدم موقع <strong>market-card99.com</strong> خدماته منذ عام 2018، ويعرض حاليًا مجموعة متنوعة تشمل شحن أكثر من 200 تطبيق ولعبة مختلفة، مع استمرار إضافة المزيد.
+    </p>
+    <p>
+      يمكن للاعبين والتجار بيع المنتجات مثل رموز <strong>coupon</strong> والشحن المباشر عبر معرف الحساب على مدار 24 ساعة، حيث يتم تسليم أموال اللعبة خلال 10 دقائق بواسطة الموزعين المعتمدين.
+    </p>
+    <p>
+      يوفر الموقع نظام ترتيب للأعضاء، مما يتيح الحصول على خصومات أكبر مع زيادة عمليات الشراء، بالإضافة إلى أسعار خاصة لأصحاب المواقع والمتاجر.
+    </p>
+    <p>
+      نقدم أيضًا خدمات تصميم المواقع والتطبيقات منذ انطلاق الخدمة، ويعمل فريق الدعم المباشر على مساعدة اللاعبين والوكلاء في جميع جوانب الخدمة.
+    </p>
+    <p>
+      يمكنكم الحصول على معلومات إضافية على مدار الساعة من خلال خط <strong>WhatsApp</strong> أو عبر <strong>البريد الإلكتروني</strong>.
+    </p>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<script>
+  const toggleBtn = document.getElementById('modeToggle');
+  const body = document.body;
+  const navbar = document.querySelector('.navbar');
+  const brand = document.querySelector('.navbar-brand');
+  const offcanvas = document.querySelector('.offcanvas');
+
+  toggleBtn.addEventListener('click', () => {
+    body.classList.toggle('light-mode');
+    body.classList.toggle('dark-mode');
+
+    navbar && navbar.classList.toggle('light-mode');
+    navbar && navbar.classList.toggle('dark-mode');
+
+    brand && brand.classList.toggle('light-mode');
+    brand && brand.classList.toggle('dark-mode');
+
+    offcanvas && offcanvas.classList.toggle('light-mode');
+    offcanvas && offcanvas.classList.toggle('dark-mode');
+  });
+
+  // اجعل الوضع الليلي هو الافتراضي
+  window.onload = () => {
+    body.classList.add('dark-mode');
+    navbar && navbar.classList.add('dark-mode');
+    brand && brand.classList.add('dark-mode');
+    offcanvas && offcanvas.classList.add('dark-mode');
+  };
+</script>
+
+</body>
+</html>

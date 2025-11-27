@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إنشاء حساب</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #1b1b1b;
+      color: #fff;
+      font-family: 'Cairo', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .signup-container {
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .signup-box {
+      background-color: #121212;
+      padding: 30px;
+      border-radius: 10px;
+      border: 1px solid #333;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+    }
+
+    .signup-box h2 {
+      color: #f0b90b;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .form-control {
+      background-color: #1b1b1b;
+      color: #fff;
+      border: 1px solid #555;
+    }
+
+    .form-control:focus {
+      border-color: #f0b90b;
+      box-shadow: none;
+    }
+
+    .btn {
+      background-color: #f0b90b;
+      color: #000;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background-color: #e0a800;
+    }
+
+    .signup-box a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 14px;
+      display: block;
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .signup-box a:hover {
+      color: #f0b90b;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="signup-container">
+    <form class="signup-box">
+      <h2><i class="fas fa-user-plus"></i> إنشاء حساب</h2>
+
+      <div class="mb-3">
+        <label for="fullname" class="form-label">الاسم الكامل</label>
+        <input type="text" class="form-control" id="fullname" placeholder="أدخل اسمك الكامل">
+      </div>
+
+      <div class="mb-3">
+        <label for="username" class="form-label">اسم المستخدم</label>
+        <input type="text" class="form-control" id="username" placeholder="أدخل اسم المستخدم">
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">البريد الإلكتروني (Gmail)</label>
+        <input type="email" class="form-control" id="email" placeholder="example@gmail.com">
+      </div>
+
+      <div class="mb-3">
+        <label for="phone" class="form-label">رقم الهاتف</label>
+        <input type="tel" class="form-control" id="phone" placeholder="01012345678">
+      </div>
+
+      <div class="mb-3">
+        <label for="address" class="form-label">العنوان</label>
+        <input type="text" class="form-control" id="address" placeholder="أدخل عنوانك">
+      </div>
+
+      <div class="mb-3">
+        <label for="password" class="form-label">كلمة المرور</label>
+        <input type="password" class="form-control" id="password" placeholder="********">
+      </div>
+
+      <div class="mb-3">
+        <label for="confirm-password" class="form-label">تأكيد كلمة المرور</label>
+        <input type="password" class="form-control" id="confirm-password" placeholder="********">
+      </div>
+
+      <button type="submit" class="btn w-100">تسجيل</button>
+
+      <a href="#">لديك حساب؟ تسجيل الدخول</a>
+    </form>
+  </div>
+
+</body>
+</html>
